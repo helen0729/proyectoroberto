@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BasketShop - Catálogo</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://kit.fontawesome.com/a2d04b5b1b.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <!-- ENCABEZADO -->
+  <header>
+    <h1>BasketShop</h1>
+    <nav>
+      <ul>
+        <li><a href="#inicio" class="active">Inicio</a></li>
+        <li class="submenu">
+          <a href="#catalogo">Catálogo ▾</a>
+          <ul class="submenu-opciones">
+            <li><a href="#tenis">Tenis</a></li>
+            <li><a href="#calcetas">Calcetas</a></li>
+            <li><a href="#balones">Balones</a></li>
+            <li><a href="#mangas">Mangas</a></li>
+            <li><a href="#jerseys">Jerseys</a></li>
+            <li><a href="#mochilas">Mochilas</a></li>
+          </ul>
+        </li>
+        <li><a href="#video">Video</a></li>
+        <li><a href="#ubicacion">Ubicación</a></li>
+        <li><a href="#" id="chatbot-btn">Chatbot</a></li>
+        <li><a href="https://wa.me/5215555555555" target="_blank" class="whatsapp-link">
+          <i class="fab fa-whatsapp"></i> Contacto
+        </a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- SECCIÓN INICIO -->
+  <section class="hero" id="inicio">
+    <h2>Más que un deporte, una pasión</h2>
+    <p>
+      El básquet no solo se juega con las manos, también con el corazón.  
+      Cada rebote, cada tiro, cada movimiento cuenta una historia de esfuerzo, trabajo en equipo y amor por el juego.
+      Los mejores artículos de baloncesto con precios accesibles, entrega rápida y calidad garantizada.
+    </p>
+
+    <div class="carrusel-container">
+      <div class="carrusel" id="carrusel">
+        <img src="TENIS1.jpg" alt="Tenis 1">
+        <img src="tenis2.jpg" alt="Tenis 2">
+        <img src="tenis3.jpg" alt="Tenis 3">
+        <img src="tenis4.jpg" alt="Tenis 4">
+        <img src="tenis6.jpg" alt="Tenis 5">
+        <img src="1 (1).jpg" alt="Calcetas 1">
+        <img src="2.jpg" alt="Calcetas 2">
+        <img src="3.jpg" alt="Calcetas 3">
+        <img src="4.avif" alt="Calcetas 4">
+        <img src="5 (1).jpg" alt="Calcetas 5">
+        <img src="1 (2).jpg" alt="Balón 1">
+        <img src="2 (1).jpg" alt="Balón 2">
+        <img src="3 (1).jpg" alt="Balón 3">
+        <img src="4.webp" alt="Balón 4">
+        <img src="5 (2).jpg" alt="Balón 5">
+        <img src="jersey1.jpg" alt="Jersey 1">
+        <img src="jersey2.jpg" alt="Jersey 2">
+        <img src="jersey3.jpg" alt="Jersey 3">
+        <img src="mochila1.jpg" alt="Mochila 1">
+        <img src="mochila3.jpg" alt="Mochila 2">
+      </div>
+      <button class="btn prev" onclick="moverCarrusel(-1)">&#10094;</button>
+      <button class="btn next" onclick="moverCarrusel(1)">&#10095;</button>
+    </div>
+  </section>
+
+  <!-- CATÁLOGO -->
+  <section class="catalogo" id="catalogo">
+    <h2>Catálogo</h2>
+
+    <!-- TENIS -->
+    <div class="seccion" id="tenis">
+      <h3>Tenis</h3>
+      <div class="grid-productos">
+        <div class="producto"><img src="TENIS1.jpg"><p class="nombre">Tenis modelo A</p><p class="precio">$10.00</p></div>
+        <div class="producto"><img src="tenis2.jpg"><p class="nombre">Tenis modelo B</p><p class="precio">$40.00</p></div>
+        <div class="producto"><img src="tenis3.jpg"><p class="nombre">Tenis modelo C</p><p class="precio">$30.00</p></div>
+        <div class="producto"><img src="tenis4.jpg"><p class="nombre">Tenis modelo D</p><p class="precio">$20.00</p></div>
+        <div class="producto"><img src="tenis6.jpg"><p class="nombre">Tenis modelo E</p><p class="precio">$50.00</p></div>
+      </div>
+    </div>
+
+    <!-- CALCETAS -->
+    <div class="seccion" id="calcetas">
+      <h3>Calcetas</h3>
+      <div class="grid-productos">
+        <div class="producto"><img src="1 (1).jpg"><p class="nombre">Calcetas Basket 1</p><p class="precio">$5.00</p></div>
+        <div class="producto"><img src="2.jpg"><p class="nombre">Calcetas Basket 2</p><p class="precio">$10.00</p></div>
+        <div class="producto"><img src="3.jpg"><p class="nombre">Calcetas Basket 3</p><p class="precio">$15.00</p></div>
+        <div class="producto"><img src="4.avif"><p class="nombre">Calcetas Basket 4</p><p class="precio">$20.00</p></div>
+        <div class="producto"><img src="5 (1).jpg"><p class="nombre">Calcetas Basket 5</p><p class="precio">$25.00</p></div>
+      </div>
+    </div>
+
+    <!-- BALONES -->
+    <div class="seccion" id="balones">
+      <h3>Balones</h3>
+      <div class="grid-productos">
+        <div class="producto"><img src="1 (2).jpg"><p class="nombre">Balón Oficial 1</p><p class="precio">$20.00</p></div>
+        <div class="producto"><img src="2 (1).jpg"><p class="nombre">Balón Oficial 2</p><p class="precio">$10.00</p></div>
+        <div class="producto"><img src="3 (1).jpg"><p class="nombre">Balón Oficial 3</p><p class="precio">$5.00</p></div>
+        <div class="producto"><img src="4.webp"><p class="nombre">Balón Oficial 4</p><p class="precio">$18.00</p></div>
+        <div class="producto"><img src="5 (2).jpg"><p class="nombre">Balón Oficial 5</p><p class="precio">$26.00</p></div>
+      </div>
+    </div>
+
+    <!-- MANGAS -->
+    <div class="seccion" id="mangas">
+      <h3>Mangas</h3>
+      <div class="grid-productos">
+        <div class="producto"><img src="1.jpg"><p class="nombre">Manga de compresión 1</p><p class="precio">$10.00</p></div>
+        <div class="producto"><img src="2 (1).png"><p class="nombre">Manga de compresión 2</p><p class="precio">$40.00</p></div>
+        <div class="producto"><img src="3.avif"><p class="nombre">Manga de compresión 3</p><p class="precio">$30.00</p></div>
+        <div class="producto"><img src="4.jpg"><p class="nombre">Manga de compresión 4</p><p class="precio">$20.00</p></div>
+        <div class="producto"><img src="5.jpg"><p class="nombre">Manga de compresión 5</p><p class="precio">$10.00</p></div>
+      </div>
+    </div>
+
+    <!-- JERSEYS -->
+    <div class="seccion" id="jerseys">
+      <h3>Jerseys</h3>
+      <div class="grid-productos">
+        <div class="producto"><img src="jersey1.jpg"><p class="nombre">Jersey 1</p><p class="precio">$10.00</p></div>
+        <div class="producto"><img src="jersey2.jpg"><p class="nombre">Jersey 2</p><p class="precio">$20.00</p></div>
+        <div class="producto"><img src="jersey3.jpg"><p class="nombre">Jersey 3</p><p class="precio">$10.00</p></div>
+        <div class="producto"><img src="jersey4.jpg"><p class="nombre">Jersey 4</p><p class="precio">$20.00</p></div>
+        <div class="producto"><img src="jersey5.jpg"><p class="nombre">Jersey 5</p><p class="precio">$10.00</p></div>
+      </div>
+    </div>
+
+    <!-- MOCHILAS -->
+    <div class="seccion" id="mochilas">
+      <h3>Mochilas</h3>
+      <div class="grid-productos">
+        <div class="producto"><img src="mochila1.jpg"><p class="nombre">Mochila deportiva 1</p><p class="precio">$10.00</p></div>
+        <div class="producto"><img src="mochila2.jpg"><p class="nombre">Mochila deportiva 2</p><p class="precio">$20.00</p></div>
+        <div class="producto"><img src="mochila3.jpg"><p class="nombre">Mochila deportiva 3</p><p class="precio">$30.00</p></div>
+        <div class="producto"><img src="mochila4.jpg"><p class="nombre">Mochila deportiva 4</p><p class="precio">$40.00</p></div>
+        <div class="producto"><img src="mochila5.jpg"><p class="nombre">Mochila deportiva 5</p><p class="precio">$50.00</p></div>
+      </div>
+    </div>
+  </section>
+    <!-- VIDEO -->
+  <section class="video-seccion" id="video">
+  <h2>Video Destacado</h2>
+  <p>Un vistazo al verdadero espíritu del baloncesto 🏀🔥</p>
+
+  <div class="video-wrapper">
+    <video controls>
+      <source src="kobe6.mp4" type="video/mp4">
+      Tu navegador no soporta la reproducción de video.
+    </video>
+  </div>
+</section>
+
+  <!-- UBICACIÓN -->
+  <section class="ubicacion" id="ubicacion">
+    <h2>Nuestra Ubicación</h2>
+    <p>Visítanos en nuestro punto principal, donde el baloncesto se vive en cada detalle 🏀</p>
+
+    <div class="mapa">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3764.630708518693!2d-99.10882662577987!3d19.361624844744792!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85d1ff68b5f9f04d%3A0x5e016ec9a72c0d1!2sPalacio%20de%20los%20Deportes!5e0!3m2!1ses-419!2smx!4v1730782058919!5m2!1ses-419!2smx"
+        width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy">
+      </iframe>
+      <a href="https://www.google.com/maps/place/Palacio+de+los+Deportes/" target="_blank" class="btn-mapa">Abrir en Google Maps</a>
+    </div>
+  </section>
+
+  <!-- CHATBOT -->
+  <div class="chatbot" id="chatbot">
+    <div class="chat-header">
+      <h4>ElenBot 🏀</h4>
+      <button id="cerrar-chat">&times;</button>
+    </div>
+    <div class="chat-body" id="chat-body">
+      <p><strong>ElenBot:</strong> ¡Hola! 👋 Soy ElenBot. Pregúntame sobre productos, precios o envíos.</p>
+    </div>
+    <div class="chat-input">
+      <input type="text" id="mensaje" placeholder="Escribe tu mensaje...">
+      <button id="enviar">Enviar</button>
+    </div>
+  </div>
+
+  <!-- PIE DE PÁGINA -->
+  <footer>
+    © 2025 BasketShop - Todos los derechos reservados
+  </footer>
+
+  <!-- SCRIPT -->
+  <script>
+    /* --- CARRUSEL --- */
+    const carrusel = document.getElementById('carrusel');
+    const imgs = carrusel.querySelectorAll('img');
+    let indice = 0;
+    function moverCarrusel(dir) {
+      indice = (indice + dir + imgs.length) % imgs.length;
+      carrusel.style.transform = `translateX(-${indice * 100}%)`;
+    }
+    setInterval(() => moverCarrusel(1), 4000);
+
+    /* --- SCROLL SUAVE --- */
+    document.querySelectorAll('a[href^="#"]').forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        document.querySelector(link.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
+
+    /* --- CHATBOT --- */
+    const chatbotBtn = document.getElementById('chatbot-btn');
+    const chatbot = document.getElementById('chatbot');
+    const cerrarChat = document.getElementById('cerrar-chat');
+    const enviarBtn = document.getElementById('enviar');
+    const chatBody = document.getElementById('chat-body');
+    const inputMensaje = document.getElementById('mensaje');
+
+    chatbotBtn.addEventListener('click', () => chatbot.classList.toggle('activo'));
+    cerrarChat.addEventListener('click', () => chatbot.classList.remove('activo'));
+
+    function respuestaIA(texto) {
+      texto = texto.toLowerCase();
+      if (texto.includes("precio") || texto.includes("cuesta")) {
+        return "Los precios varían según el producto 🏷️. Puedes revisar la sección de catálogo para verlos.";
+      } else if (texto.includes("envío") || texto.includes("entrega")) {
+        return "Hacemos envíos a todo México 🇲🇽. El tiempo de entrega promedio es de 3 a 5 días hábiles.";
+      } else if (texto.includes("horario") || texto.includes("abren")) {
+        return "Nuestro horario es de lunes a sábado de 9 a.m. a 8 p.m. ⏰";
+      } else if (texto.includes("balón") || texto.includes("balones")) {
+        return "Tenemos balones de alta calidad 🏀 con agarre profesional y distintos tamaños.";
+      } else if (texto.includes("hola") || texto.includes("buenas")) {
+        return "¡Hola! 👋 Soy ElenBot, ¿buscas algo en específico?";
+      } else {
+        return "No estoy segura 🤔, pero puedo ayudarte con productos, precios o envíos.";
+      }
+    }
+
+    enviarBtn.addEventListener('click', () => {
+      const texto = inputMensaje.value.trim();
+      if (texto !== "") {
+        chatBody.innerHTML += `<p><strong>Tú:</strong> ${texto}</p>`;
+        inputMensaje.value = "";
+        setTimeout(() => {
+          const respuesta = respuestaIA(texto);
+          chatBody.innerHTML += `<p><strong>ElenBot:</strong> ${respuesta}</p>`;
+          chatBody.scrollTop = chatBody.scrollHeight;
+        }, 600);
+      }
+    });
+  </script>
+</body>
+</html>
